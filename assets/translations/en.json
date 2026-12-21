@@ -1,0 +1,12 @@
+{
+  "app_name": "Ordary",
+  "loading": "Loading...",
+  "error": "Something went wrong",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "ok": "OK",
+  "arabic": "العربية",
+  "english": "English",
+  "no_internet": "No internet connection"
+}
