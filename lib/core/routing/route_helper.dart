@@ -1,7 +1,7 @@
-import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../features/language/ui/screens/language_selection_screen.dart';
+import '../../features/splash/ui/screens/splash_screen.dart';
 import 'routes.dart';
 
 /// Application GoRouter configuration.
@@ -10,25 +10,18 @@ abstract class RouteHelper {
   RouteHelper._();
 
   static final GoRouter router = GoRouter(
-    initialLocation: Routes.initial,
+    initialLocation: Routes.splash,
     routes: [
       GoRoute(
-        path: Routes.initial,
-        name: Routes.initial,
-        builder: (context, state) => const _InitialPlaceholderScreen(),
+        path: Routes.splash,
+        name: Routes.splash,
+        builder: (context, state) => const SplashScreen(),
+      ),
+      GoRoute(
+        path: Routes.languageSelection,
+        name: Routes.languageSelection,
+        builder: (context, state) => const LanguageSelectionScreen(),
       ),
     ],
   );
-}
-
-class _InitialPlaceholderScreen extends StatelessWidget {
-  const _InitialPlaceholderScreen();
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text('app_name'.tr())),
-      body: Center(child: Text('app_name'.tr())),
-    );
-  }
 }
