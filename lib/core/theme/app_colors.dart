@@ -35,6 +35,7 @@ abstract class AppColors {
   static const Color surfaceTint = Color(0xFFFCFAFF);
   static const Color surfaceMuted = Color(0xFFF3F0F7);
   static const Color surfaceSubtle = Color(0xFFF2EFF6);
+  static const Color splashBackground = Color(0xFFF7F8FC);
   static const Color borderLight = Color(0xFFECE7F2);
   static const Color borderSoft = Color(0xFFE8E3ED);
 

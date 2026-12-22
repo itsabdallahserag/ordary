@@ -3,5 +3,6 @@
 abstract class Routes {
   Routes._();
 
-  static const String initial = '/';
+  static const String splash = '/';
+  static const String languageSelection = '/language-selection';
 }
