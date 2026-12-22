@@ -1,5 +1,7 @@
 import 'package:go_router/go_router.dart';
 
+import '../../features/auth/ui/screens/login_screen.dart';
+import '../../features/auth/ui/screens/register_screen.dart';
 import '../../features/language/ui/screens/language_selection_screen.dart';
 import '../../features/splash/ui/screens/splash_screen.dart';
 import 'routes.dart';
@@ -21,6 +23,16 @@ abstract class RouteHelper {
         path: Routes.languageSelection,
         name: Routes.languageSelection,
         builder: (context, state) => const LanguageSelectionScreen(),
+      ),
+      GoRoute(
+        path: Routes.login,
+        name: Routes.login,
+        builder: (context, state) => const LoginScreen(),
+      ),
+      GoRoute(
+        path: Routes.register,
+        name: Routes.register,
+        builder: (context, state) => const RegisterScreen(),
       ),
     ],
   );

@@ -9,16 +9,20 @@ class AppPrimaryButton extends StatelessWidget {
     super.key,
     required this.label,
     required this.onPressed,
+    this.height,
   });
 
   final String label;
   final VoidCallback? onPressed;
 
+  /// Button height in design pixels (defaults to 58).
+  final double? height;
+
   @override
   Widget build(BuildContext context) {
     return SizedBox(
       width: double.infinity,
-      height: 58.h,
+      height: (height ?? 58).h,
       child: ElevatedButton(
         onPressed: onPressed,
         child: Text(label),
