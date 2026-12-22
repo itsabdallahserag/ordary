@@ -6,7 +6,10 @@
   "cancel": "إلغاء",
   "confirm": "تأكيد",
   "ok": "حسناً",
-  "arabic": "العربية",
+  "arabic": "عربي",
   "english": "English",
-  "no_internet": "لا يوجد اتصال بالإنترنت"
+  "no_internet": "لا يوجد اتصال بالإنترنت",
+  "choose_language": "اختر لغتك",
+  "choose_language_subtitle": "اختر اللغة التي تود الاستمرار بها",
+  "continue": "التالي"
 }

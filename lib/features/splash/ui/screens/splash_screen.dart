@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../../core/routing/routes.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../widgets/splash_logo_placeholder.dart';
 
@@ -24,14 +26,20 @@ class _SplashScreenState extends State<SplashScreen>
     _controller = AnimationController(
       vsync: this,
       duration: const Duration(milliseconds: 1200),
-    )..repeat(reverse: true);
+    )
+      ..addStatusListener(_handleAnimationStatus)
+      ..forward();
 
-    // Moves physically left -> right -> left regardless of RTL/LTR locale.
+    // Moves physically left -> right regardless of RTL/LTR locale.
     _slideAnimation = Tween<double>(begin: -32, end: 32).animate(
       CurvedAnimation(parent: _controller, curve: Curves.easeInOut),
     );
+  }
 
-    // TODO: Navigate to the next approved screen once implemented.
+  void _handleAnimationStatus(AnimationStatus status) {
+    if (status == AnimationStatus.completed && mounted) {
+      context.pushReplacementNamed(Routes.languageSelection);
+    }
   }
 
   @override
